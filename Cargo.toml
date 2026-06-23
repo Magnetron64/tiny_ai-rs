@@ -1,0 +1,8 @@
+[package]
+name = "ramblings_of_babel"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fastrand = "2.4.1"
+tts = "0.26.3"
